@@ -151,4 +151,4 @@ require_once __DIR__ . '/includes/header.php';
   </div>
 </section>
 
-<?php require_once __DIR__ . '/includes/footer.php'; ?>
+<?php $hide_cta_strip = true; require_once __DIR__ . '/includes/footer.php'; ?>

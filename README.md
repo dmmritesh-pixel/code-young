@@ -8,6 +8,11 @@ Koi database ya Composer dependency nahi — plain PHP, Plesk pe direct chalti h
 ```
 index.php              ← Homepage (saare sections)
 book-trial.php         ← Free trial booking form (email + CSV backup)
+courses.php            ← All courses page
+summer-camp.php        ← Summer Camp 2026 page
+about.php              ← About Us page
+blog.php               ← Blog listing page
+contact.php            ← Contact page (form + details)
 includes/
   config.php           ← Site name, email, phone, courses, FAQs — saara content yahin edit karein
   header.php           ← Topbar + sticky nav + mobile menu
@@ -20,11 +25,11 @@ leads/
 .htaccess              ← includes/ folder protection
 ```
 
-## Plesk pe deploy kaise karein
+## Hostinger pe deploy kaise karein
 
-1. Plesk → **Files** → `httpdocs/` kholen.
-2. Is repo ki saari files/folders `httpdocs/` me upload karein
-   (ya Plesk → **Git** se is repo ko `httpdocs` me deploy karein).
+1. Hostinger File Manager me **public_html/** kholen.
+2. Saari files/folders seedha **public_html/** me upload karein (kisi subfolder me nahi)
+   Hostinger ka default `default.php` delete kar dein.
 3. Bas — `https://aapka-domain.com` pe site live hai. Koi build step nahi chahiye.
 
 > PHP 7.4 se 8.4 tak — koi bhi version chalega (Plesk → PHP Settings).
