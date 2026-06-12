@@ -1,0 +1,8 @@
+# Default page
+DirectoryIndex index.php
+
+# includes/ folder ki PHP files direct browser se na khulein
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^includes/ - [F,L]
+</IfModule>

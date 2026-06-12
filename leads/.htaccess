@@ -1,0 +1,2 @@
+# Leads folder ko browser se access karna block karo (Apache 2.4+)
+Require all denied
